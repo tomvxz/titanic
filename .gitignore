@@ -1,1 +1,36 @@
+# Data (supplied locally by the user)
+data/*
+!data/.gitkeep
 *.csv
+
+# Generated submissions
+submissions/*
+!submissions/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Tool caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.opencode
